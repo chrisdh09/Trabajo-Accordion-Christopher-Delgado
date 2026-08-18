@@ -1,0 +1,29 @@
+@charset "UTF-8";
+/* Tipografía, Color (fondo y texto) y Bordes */
+.accordion {
+  font-family: Arial, sans-serif;
+  background-color: lightgray;
+  color: darkblue;
+  border: 2px solid black;
+}
+
+/* Ocultar la flecha por defecto del navegador */
+.accordion summary {
+  list-style: none;
+}
+
+.accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Agregar signo (+) cuando está cerrado */
+.accordion summary::after {
+  content: " (+)";
+}
+
+/* Agregar signo (-) cuando está abierto */
+.accordion[open] summary::after {
+  content: " (-)";
+}
+
+/*# sourceMappingURL=styles.css.map */
